@@ -39,7 +39,7 @@ http://127.0.0.1:4173/indexes/index(PMD-Rendering-Revised).html
 
 ## Version control and asset hosting
 
-- GitHub repo: `https://github.com/HansenHomeAI/PMD-Rendered` (private)
+- GitHub repo: `PMD-Rendered` (private, on the Spaceport GitHub account)
 - S3 bucket: `pmd-rendered-assets-975050048887-us-west-2`
 - CloudFront distribution: `https://d2w18qmhg1cmak.cloudfront.net/renderings/`
 
